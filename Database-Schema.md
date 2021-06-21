@@ -1,1 +1,1 @@
-![Database Schema](<iframe width="560" height="315" src='https://dbdiagram.io/embed/60cd2c080c1ff875fcd58357'> </iframe>)
+![OneUp-Schemat](https://user-images.githubusercontent.com/72828058/122834530-98345200-d2a3-11eb-98be-c2a480caa546.png)
